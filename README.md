@@ -1,66 +1,55 @@
-<h1 align="center">Hi 👋, I'm Dinuwara Muthumaldeniya</h1>
+# 🌌 VOIDBYTE55
 
-<h3 align="center">
-💻 Software Engineering Undergraduate | Aspiring Software Engineer
-</h3>
+\<div align="center">
 
-<p align="center">
-  Passionate about Software Development, Web Technologies, QA and Problem Solving.
-</p>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=9B5CFF&center=true&vCenter=true&width=600&lines=Welcome+to+VOIDBYTE55;Developer+%7C+Creator+%7C+Explorer;Building+digital+worlds+one+byte+at+a+time](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=9B5CFF\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+VOIDBYTE55;Developer+%7C+Creator+%7C+Explorer;Building+digital+worlds+one+byte+at+a+time)." alt="Typing SVG" />
+
+### `BUILD. CREATE. EXPLORE.`
+
+*Exploring technology, writing code, and creating digital experiences.*
+
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science / IT Undergraduate
-- 💻 Currently working with Java, C++, Python, JavaScript and SQL
-- 🌱 Currently improving my Full Stack Development skills
-- 🧪 Interested in Software Engineering and Quality Assurance
-- 📚 Always learning new technologies
-- 🚀 Building real-world software projects
+- 🚀 Interested in software development and technology
+- 🎮 Exploring 3D game development
+- 💻 Learning and building practical projects
+- 🌱 Always experimenting with new technologies
+- ⚡ Turning ideas into reality, one project at a time
+
+## 🛠️ Tech Stack
+
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=java,python,js,react,nodejs,express,mongodb,spring,html,css,git,github,linux,vscode&theme=dark](https://skillicons.dev/icons?i=java,python,js,react,nodejs,express,mongodb,spring,html,css,git,github,linux,vscode\&theme=dark)" /> \</p>
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=voidbyte55&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=voidbyte55\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=voidbyte55&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=voidbyte55\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+## 🐍 Contribution Activity
+
+\<div align="center">
+
+
+
+\</div>
 
 ---
 
-## 🤝 Connect With Me
+\<div align="center">
 
-<p align="left">
+### 🌙 Thanks for visiting VOIDBYTE55
 
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+*Keep building. Keep exploring.*
 
-<a href="mailto:dinuwaramuthumaldeniya@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,12,20\&height=100\&section=footer)" width="100%" />
 
-<a href="https://github.com/DinuwaraMuthumaldeniya">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-## 🛠️ Languages and Tools
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=java,cpp,python,js,html,css,php,mysql,react,nextjs,git,github,vscode,linux"/>
-
-</p>
-
----
-
-## 👀 Profile Views
-
-<p align="left">
-
-<img src="https://komarev.com/ghpvc/?username=DinuwaraMuthumaldeniya&label=Profile%20Views&style=flat"/>
-
-</p>
-
----
-
-<p align="center">
-⭐ Thanks for visiting my GitHub profile!
-</p>
+\</div>
