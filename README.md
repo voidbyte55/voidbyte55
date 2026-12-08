@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="./voidbyte55-banner.gif" width="100%" />
+</div>
 # 🌌 VOIDBYTE55
 
 <div align="center">
